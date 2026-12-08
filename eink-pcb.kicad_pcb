@@ -1117,7 +1117,7 @@
 			(uuid "aa726274-26c9-4de7-82bc-5f13e6438944")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/ESP32-S3-WROOM-1-N4.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/ESP32-S3-WROOM-1-N4.wrl"
 			(offset
 				(xyz 0 3.7 0.01)
 			)
@@ -1398,7 +1398,7 @@
 			(uuid "f9764178-4938-4222-8ac0-c4644b299631")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/FC-2012HRK-620D.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/FC-2012HRK-620D.wrl"
 			(offset
 				(xyz 0 0 0.01)
 			)
@@ -2517,7 +2517,7 @@
 			(uuid "cfaf264d-cab0-4d51-a702-6ed29dfd7b33")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/SI1308EDL_C7603347.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/SI1308EDL_C7603347.wrl"
 			(offset
 				(xyz 0 0 0.075)
 			)
@@ -3316,7 +3316,7 @@
 			(uuid "9c562efe-3c4d-4764-90c8-d796a4ded353")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/FC-A2012BK-470H2.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/FC-A2012BK-470H2.wrl"
 			(offset
 				(xyz 0 0 0.01)
 			)
@@ -3801,7 +3801,7 @@
 			(uuid "362fd7a6-1550-4448-9fd9-cf245c4214d5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/FFC05001-24SBA124W5M.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/FFC05001-24SBA124W5M.wrl"
 			(offset
 				(xyz 15.9 0 -2)
 			)
@@ -5627,7 +5627,7 @@
 			(uuid "ec1a7478-801f-49e5-81c7-f3f23dea06cf")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/FC-A2012BK-470H2.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/FC-A2012BK-470H2.wrl"
 			(offset
 				(xyz 0 0 0.01)
 			)
@@ -8527,7 +8527,7 @@
 			(uuid "1ab72d41-375c-4223-8f73-48a3605a0566")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/B2B-PH-K-S_LF_SN.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/B2B-PH-K-S_LF_SN.wrl"
 			(offset
 				(xyz -0.9995 0 -0)
 			)
@@ -10768,7 +10768,7 @@
 			(uuid "2075df92-786b-48f4-bd80-b7211eb29b27")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/B2B-PH-K-S_LF_SN.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/B2B-PH-K-S_LF_SN.wrl"
 			(offset
 				(xyz -0.9995 0 -0)
 			)
@@ -13193,7 +13193,7 @@
 			(uuid "110f8500-b174-4cb6-b2cf-d284eebf7a72")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/MBR0530.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/MBR0530.wrl"
 			(offset
 				(xyz 0 0 0.55)
 			)
@@ -14507,7 +14507,7 @@
 			(uuid "62327dc3-9e9e-41d6-b794-dde857573e8d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/B2B-PH-K-S_LF_SN.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/B2B-PH-K-S_LF_SN.wrl"
 			(offset
 				(xyz -0.9995 0 -0)
 			)
@@ -14808,7 +14808,7 @@
 			(uuid "1b206ba7-b54c-40e9-8640-b6989a54355a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/MBR0530.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/MBR0530.wrl"
 			(offset
 				(xyz 0 0 0.55)
 			)
@@ -17987,7 +17987,7 @@
 			(uuid "27f84d84-a50f-409a-9698-d122a93c626f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/MBR0530.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/MBR0530.wrl"
 			(offset
 				(xyz 0 0 0.55)
 			)
@@ -20670,7 +20670,7 @@
 			(uuid "8cc1335d-0f96-4de9-bbca-2eaee694fb1f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/JLCImport.3dshapes/CY43-10UH.wrl"
+		(model "${KIPRJMOD}/JLCImport.3dshapes/CY43-10UH.wrl"
 			(offset
 				(xyz 0 0 0.01)
 			)

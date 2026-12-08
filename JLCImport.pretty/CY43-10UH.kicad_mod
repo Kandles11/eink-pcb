@@ -33,7 +33,7 @@
   (fp_line (start -2.600965 -2.600965) (end -0.599441 -2.600965) (stroke (width 0.254001) (type solid)) (layer "F.SilkS") (uuid "e24b4318-8bbf-4b2c-bd13-07201d1bc219"))
   (pad "1" smd rect (at -1.549911 0) (size 1.9 4.5) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "8dc6eb87-6483-415d-81ab-f3a24a684ac0"))
   (pad "2" smd rect (at 1.549911 0) (size 1.9 4.5) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "daf49b25-8bfa-47e3-a9d3-48052e8f3bff"))
-  (model "${KIPRJMOD}/lib/JLCImport.3dshapes/CY43-10UH.wrl"
+  (model "${KIPRJMOD}/JLCImport.3dshapes/CY43-10UH.wrl"
     (offset (xyz 0 0 0.01))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 -90))

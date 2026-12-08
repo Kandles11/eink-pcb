@@ -43,7 +43,7 @@
   (fp_poly (pts (xy -0.254001 1.143002) (xy -0.254001 1.651003) (xy -2.921006 1.651003) (xy -2.921006 0.381001) (xy -2.413005 0.381001) (xy -2.413005 1.143002)) (stroke (width 0) (type solid)) (fill solid) (layer "F.Fab") (uuid "f7ffd5a7-2bbb-4181-af9e-8c5f88e68414"))
   (pad "2" thru_hole oval (at -1 0 180) (size 1.6 1.6) (drill 0.900025) (layers "*.Cu" "*.Mask") (uuid "e98445cb-cd8a-4385-8226-214b45309dd2"))
   (pad "1" thru_hole oval (at 1 0 180) (size 1.6 1.6) (drill 0.900025) (layers "*.Cu" "*.Mask") (uuid "4163a511-4004-4f53-a483-13a56881db71"))
-  (model "${KIPRJMOD}/lib/JLCImport.3dshapes/B2B-PH-K-S_LF_SN.wrl"
+  (model "${KIPRJMOD}/JLCImport.3dshapes/B2B-PH-K-S_LF_SN.wrl"
     (offset (xyz -0.9995 0 -0))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 -180))

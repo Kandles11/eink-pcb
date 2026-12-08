@@ -38,7 +38,7 @@
   (fp_poly (pts (xy -1.6 0) (xy -0.6 0) (xy -0.6 -0.149987) (xy -1.6 -0.149987)) (stroke (width 0) (type solid)) (fill solid) (layer "F.Fab") (uuid "7bb390e7-999a-4c9b-a57e-4b00f021b421"))
   (pad "2" smd rect (at 1.100025 -0.000102 180) (size 1 1.250013) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "35c2304c-1fe8-4fc8-b045-e365b03a8b63"))
   (pad "1" smd rect (at -1.100127 -0.000102 180) (size 1 1.250013) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "3ddfec89-9c52-4d66-b5e6-e8033fb6d9aa"))
-  (model "${KIPRJMOD}/lib/JLCImport.3dshapes/FC-2012HRK-620D.wrl"
+  (model "${KIPRJMOD}/JLCImport.3dshapes/FC-2012HRK-620D.wrl"
     (offset (xyz 0 0 0.01))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))

@@ -59,7 +59,7 @@
   (pad "24" smd rect (at 5.750191 -1.175006) (size 0.250013 1.3) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "5e21a298-106d-4688-9f51-97244e470c51"))
   (pad "25" smd rect (at 7.725044 1.175006) (size 2.4 3) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "04c38d90-0899-47b2-a016-72991ee299b2"))
   (pad "26" smd rect (at -7.725044 1.175006) (size 2.4 3) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "5de50e2c-4dd4-419e-9fa2-a82d39d823be"))
-  (model "${KIPRJMOD}/lib/JLCImport.3dshapes/FFC05001-24SBA124W5M.wrl"
+  (model "${KIPRJMOD}/JLCImport.3dshapes/FFC05001-24SBA124W5M.wrl"
     (offset (xyz 15.9 0 -2))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))
