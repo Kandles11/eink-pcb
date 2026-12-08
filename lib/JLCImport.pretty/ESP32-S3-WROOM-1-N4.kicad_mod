@@ -80,7 +80,7 @@
   (pad "41" smd rect (at -2.899543 0.164973 90) (size 0.9 0.9) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "3754c1f8-dd24-403a-b0c6-0d648e81e576"))
   (pad "41" smd rect (at -1.499492 0.164973 90) (size 0.9 0.9) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "7aee0e3a-d203-418d-9d5a-69fd595208cf"))
   (pad "41" smd rect (at -0.099441 0.164973 90) (size 0.9 0.9) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "4ad55c0d-4da1-460d-bbea-03587f1e3ed8"))
-  (model "${KIPRJMOD}/JLCImport.3dshapes/ESP32-S3-WROOM-1-N4.wrl"
+  (model "${KIPRJMOD}/lib/JLCImport.3dshapes/ESP32-S3-WROOM-1-N4.wrl"
     (offset (xyz 0 3.7 0.01))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))

@@ -5,7 +5,114 @@
 	(uuid "99916884-20cb-43a4-b331-2f57c874a6c2")
 	(paper "A4")
 	(lib_symbols
-		(symbol "JLCImport:B2B-XH-A_LF_SN"
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "JLCImport:B2B-PH-K-S_LF_SN"
 			(pin_names
 				(offset 1.016)
 			)
@@ -13,22 +120,22 @@
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "CN"
-				(at 0 5.81 0)
+				(at 0 7.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "B2B-XH-A_LF_SN"
-				(at 0 -5.81 0)
+			(property "Value" "B2B-PH-K-S_LF_SN"
+				(at 0 -7.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" "JLCImport:B2B-XH-A_LF_SN"
+			(property "Footprint" "JLCImport:B2B-PH-K-S_LF_SN"
 				(at 0 0 0)
 				(effects
 					(font
@@ -37,7 +144,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-XH-A-LF-SN_C158012.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-PH-K-S-LF-SN_C131337.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -46,7 +153,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "-25℃~+85℃ 1 1x2P 2 2.5mm 250V 2P 3A 5.75mm 7.4mm 7mm Brass K Pin PA66 Through Hole Tin UL94V-0 White XH 插件,P=2.5mm Wire To Board Connector ROHS"
+			(property "Description" "-25℃~+85℃ 1 100V 1x2P 2 2A 2P 2mm 4.5mm 5.9mm 6mm Brass K Pin PA66 PH Through Hole Tin UL94V-0 White 插件,P=2mm Wire To Board Connector ROHS"
 				(at 0 0 0)
 				(effects
 					(font
@@ -55,7 +162,7 @@
 					(hide yes)
 				)
 			)
-			(property "LCSC" "C158012"
+			(property "LCSC" "C131337"
 				(at 0 0 0)
 				(effects
 					(font
@@ -73,7 +180,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer Part" "B2B-XH-A(LF)(SN)"
+			(property "Manufacturer Part" "B2B-PH-K-S(LF)(SN)"
 				(at 0 0 0)
 				(effects
 					(font
@@ -82,7 +189,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "B2B-XH-A(LF)(SN) C158012 CONN-TH_B2B-XH-A-LF-SN JST"
+			(property "ki_keywords" "B2B-PH-K-S(LF)(SN) C131337 CONN-TH_B2B-PH-K-S JST"
 				(at 0 0 0)
 				(effects
 					(font
@@ -91,28 +198,10 @@
 					(hide yes)
 				)
 			)
-			(symbol "B2B-XH-A_LF_SN_0_1"
-				(circle
-					(center -2.54 2.54)
-					(radius 0.381)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 -3.81) (xy 5.9411 -3.8002) (xy 6.0364 -3.7713) (xy 6.1242 -3.7244) (xy 6.2012 -3.6612)
-						(xy 6.2644 -3.5842) (xy 6.3113 -3.4964) (xy 6.3403 -3.4011) (xy 6.35 -3.302) (xy 6.3403 3.4011)
-						(xy 6.3113 3.4964) (xy 6.2644 3.5842) (xy 6.2012 3.6612) (xy 6.1242 3.7244) (xy 6.0364 3.7713)
-						(xy 5.9411 3.8002) (xy 5.842 3.81) (xy -3.4011 3.8002) (xy -3.4964 3.7713) (xy -3.5842 3.7244)
-						(xy -3.6612 3.6612) (xy -3.7244 3.5842) (xy -3.7713 3.4964) (xy -3.8002 3.4011) (xy -3.81 3.302)
-						(xy -3.8002 -3.4011) (xy -3.7713 -3.4964) (xy -3.7244 -3.5842) (xy -3.6612 -3.6612) (xy -3.5842 -3.7244)
-						(xy -3.4964 -3.7713) (xy -3.4011 -3.8002) (xy -3.302 -3.81) (xy 5.842 -3.81)
-					)
+			(symbol "B2B-PH-K-S_LF_SN_0_1"
+				(rectangle
+					(start -6.35 5.08)
+					(end 1.27 -5.08)
 					(stroke
 						(width 0.254)
 						(type solid)
@@ -121,9 +210,9 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
-					(at -6.35 1.27 0)
-					(length 2.54)
+				(pin input line
+					(at 6.35 2.54 180)
+					(length 5.08)
 					(name "1"
 						(effects
 							(font
@@ -139,9 +228,9 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -6.35 -1.27 0)
-					(length 2.54)
+				(pin input line
+					(at 6.35 -2.54 180)
+					(length 5.08)
 					(name "2"
 						(effects
 							(font
@@ -4384,6 +4473,271 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "PCM_JLCPCB-Diodes:Schottky,SS34"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 2.032 0.834 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SS34"
+				(at 2.032 -1.2122 0)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "PCM_JLCPCB:D_SMA"
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407101107_MDD-Microdiode-Semiconductor-SS34_C8678.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "40V Independent Type 3A 550mV@3A SMA(DO-214AC) Schottky Diodes ROHS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C8678"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Stock" "1971586"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Price" "0.030USD"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Process" "SMT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Minimum Qty" "5"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Attrition Qty" "8"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Class" "Basic Component"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Category" "Diodes,Schottky Barrier Diodes (SBD)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "MDD（Microdiode Electronics）"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Part" "SS34"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Rectified Current" "3A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Forward Voltage (Vf@If)" "550mV@3A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Reverse Voltage (Vr)" "40V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Diode Configuration" "Independent Type"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Reverse Leakage Current (Ir)" "500uA@40V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Schottky,SS34_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy 0 -1.27) (xy 1.27 1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -1.905) (xy 1.27 -1.905) (xy 1.27 -1.27) (xy -1.27 -1.27) (xy -1.27 -0.635) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Schottky,SS34_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PCM_JLCPCB-Extended:Connector, USB-TYPE-C-16P"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -7157,6 +7511,131 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+5V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -7486,7 +7965,7 @@
 		)
 	)
 	(rectangle
-		(start 16.51 20.32)
+		(start 15.24 20.32)
 		(end 80.01 54.61)
 		(stroke
 			(width 0)
@@ -7534,6 +8013,18 @@
 		(uuid 4fbd1bb3-4cba-48da-8873-ec81eda47229)
 	)
 	(rectangle
+		(start 16.51 147.32)
+		(end 49.53 176.53)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 73d9feae-893b-42bb-9473-cacc6a5592fb)
+	)
+	(rectangle
 		(start 41.91 55.88)
 		(end 80.01 91.44)
 		(stroke
@@ -7545,9 +8036,19 @@
 		)
 		(uuid bc529618-08e7-40f0-ab85-b684178bd66c)
 	)
+	(text "VIN Power Input\n"
+		(exclude_from_sim no)
+		(at 25.654 149.606 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0b384914-a530-4e68-9a31-373b8056344e")
+	)
 	(text "Power Supply"
 		(exclude_from_sim no)
-		(at 23.622 22.352 0)
+		(at 23.622 14.478 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7656,6 +8157,12 @@
 		(uuid "20b9f3cd-711e-4d06-9c45-6dc0c4c8deea")
 	)
 	(junction
+		(at 20.32 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b68055c-352c-4d73-bdcc-bdb16ac20848")
+	)
+	(junction
 		(at 162.56 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7672,6 +8179,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "39d3db3b-353d-4d3f-ba4e-0253e373c3ef")
+	)
+	(junction
+		(at 30.48 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39f711f5-fda7-4303-9467-56443f75228c")
 	)
 	(junction
 		(at 102.87 147.32)
@@ -7696,6 +8209,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "67e39cf1-6360-4ff3-865b-c4f051789665")
+	)
+	(junction
+		(at 24.13 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6bd20f6b-b12b-47c7-bef8-94e2e27e2bfc")
 	)
 	(junction
 		(at 41.91 139.7)
@@ -7782,6 +8301,12 @@
 		(uuid "c645a185-5691-43cc-83e9-76c089d861d0")
 	)
 	(junction
+		(at 60.96 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb50b259-a4aa-4aa2-8431-ecf75269dd5a")
+	)
+	(junction
 		(at 195.58 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7810,6 +8335,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d6278c65-8877-423f-a19e-01931bfcbb35")
+	)
+	(junction
+		(at 49.53 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dda0b057-b7d0-4ece-bc98-efdb1a3c6917")
 	)
 	(junction
 		(at 25.4 34.29)
@@ -7846,6 +8377,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f14de106-97b5-4988-afc1-534371d83836")
+	)
+	(junction
+		(at 73.66 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ffa6f649-7cc1-4071-ae2b-7912dfcbc56c")
 	)
 	(no_connect
 		(at 134.62 157.48)
@@ -7983,7 +8520,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 34.29) (xy 25.4 34.29)
+			(xy 20.32 34.29) (xy 24.13 34.29)
 		)
 		(stroke
 			(width 0)
@@ -8143,6 +8680,16 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 99.06) (xy 60.96 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b45834a-3f6b-4d6a-a0ab-f01f8b18ce41")
+	)
+	(wire
+		(pts
 			(xy 251.46 52.07) (xy 254 52.07)
 		)
 		(stroke
@@ -8163,6 +8710,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 157.48) (xy 40.64 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20ca5b8c-695f-489a-988f-41e6453a9eb4")
+	)
+	(wire
+		(pts
 			(xy 59.69 45.72) (xy 68.58 45.72)
 		)
 		(stroke
@@ -8170,6 +8727,16 @@
 			(type default)
 		)
 		(uuid "212608fe-c8ba-47e0-a2d7-e8491f5e3cac")
+	)
+	(wire
+		(pts
+			(xy 20.32 33.02) (xy 20.32 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21c94102-20c6-4efd-84d2-551dad06a386")
 	)
 	(wire
 		(pts
@@ -8193,7 +8760,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 142.24) (xy 41.91 142.24)
+			(xy 54.61 142.24) (xy 49.53 142.24)
 		)
 		(stroke
 			(width 0)
@@ -8233,6 +8800,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 156.21) (xy 30.48 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30664b6d-c40d-461e-a310-8352016145fb")
+	)
+	(wire
+		(pts
 			(xy 251.46 54.61) (xy 254 54.61)
 		)
 		(stroke
@@ -8240,6 +8817,16 @@
 			(type default)
 		)
 		(uuid "308b6cea-3a09-4f0a-a677-d959c8932e8c")
+	)
+	(wire
+		(pts
+			(xy 24.13 34.29) (xy 25.4 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30f3a0be-8e51-431d-85e9-0d52aa35a90b")
 	)
 	(wire
 		(pts
@@ -8320,6 +8907,16 @@
 			(type default)
 		)
 		(uuid "3e8d4b37-7ab0-4a02-b391-a1445d84fdc0")
+	)
+	(wire
+		(pts
+			(xy 35.56 157.48) (xy 40.64 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40f5097a-86fd-46ce-b021-b12196f6aa69")
 	)
 	(wire
 		(pts
@@ -8503,16 +9100,6 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 31.75) (xy 20.32 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58629520-318e-4fb7-953d-4efd8f96c12f")
-	)
-	(wire
-		(pts
 			(xy 215.9 92.71) (xy 215.9 87.63)
 		)
 		(stroke
@@ -8520,6 +9107,16 @@
 			(type default)
 		)
 		(uuid "5a47633e-64c6-4bfa-b53f-c81aea85d264")
+	)
+	(wire
+		(pts
+			(xy 24.13 33.02) (xy 24.13 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a60b5ee-4588-4f9b-86ab-8b9123735e9c")
 	)
 	(wire
 		(pts
@@ -8743,6 +9340,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 142.24) (xy 41.91 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f59b0af-a4a1-404f-b080-09183c852d77")
+	)
+	(wire
+		(pts
 			(xy 240.03 49.53) (xy 254 49.53)
 		)
 		(stroke
@@ -8883,16 +9490,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 33.02) (xy 119.38 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa006f16-7649-46ee-ac00-736c91840597")
-	)
-	(wire
-		(pts
 			(xy 25.4 41.91) (xy 25.4 45.72)
 		)
 		(stroke
@@ -8973,13 +9570,33 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 31.75) (xy 73.66 34.29)
+			(xy 73.66 31.75) (xy 73.66 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b02f75fa-b001-4594-bbe5-efe62d151dbd")
+	)
+	(wire
+		(pts
+			(xy 24.13 25.4) (xy 24.13 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b346b343-76ee-40d0-bdcc-27c345b513bd")
+	)
+	(wire
+		(pts
+			(xy 16.51 34.29) (xy 20.32 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3f1df5e-2897-45a1-9153-d17d246b3718")
 	)
 	(wire
 		(pts
@@ -9183,16 +9800,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 33.02) (xy 91.44 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1fa8f96-50a1-4ca9-b0a8-f27eb205f59f")
-	)
-	(wire
-		(pts
 			(xy 58.42 120.65) (xy 63.5 120.65)
 		)
 		(stroke
@@ -9230,6 +9837,16 @@
 			(type default)
 		)
 		(uuid "d50fda76-0c77-45bb-87c0-29876c69fc59")
+	)
+	(wire
+		(pts
+			(xy 20.32 39.37) (xy 20.32 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d56ef1bb-a4ea-48c6-8752-76ece53cac18")
 	)
 	(wire
 		(pts
@@ -9293,6 +9910,16 @@
 	)
 	(wire
 		(pts
+			(xy 20.32 25.4) (xy 20.32 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da133be0-e24c-4e8d-b406-9d64d9299f07")
+	)
+	(wire
+		(pts
 			(xy 58.42 119.38) (xy 58.42 120.65)
 		)
 		(stroke
@@ -9320,6 +9947,16 @@
 			(type default)
 		)
 		(uuid "db8d22f6-b174-4e19-bf6b-f3bac87b2463")
+	)
+	(wire
+		(pts
+			(xy 73.66 33.02) (xy 73.66 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc3c8121-d609-43f5-9fa9-ba4ba4152ac0")
 	)
 	(wire
 		(pts
@@ -9857,7 +10494,7 @@
 	)
 	(global_label "INPUT1"
 		(shape input)
-		(at 91.44 40.64 270)
+		(at 101.6 33.02 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9868,7 +10505,7 @@
 		)
 		(uuid "6ed9f2bd-b001-4215-ac02-6a41fef6389e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.44 50.3381 90)
+			(at 101.6 42.7181 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9880,7 +10517,7 @@
 	)
 	(global_label "INPUT2"
 		(shape input)
-		(at 119.38 40.64 270)
+		(at 124.46 33.02 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9891,7 +10528,7 @@
 		)
 		(uuid "71668f99-af4b-45eb-89f3-de3f23c15781")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 119.38 50.3381 90)
+			(at 124.46 42.7181 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10561,102 +11198,6 @@
 		)
 	)
 	(symbol
-		(lib_id "JLCImport:B2B-XH-A_LF_SN")
-		(at 120.65 26.67 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0ab4b7bb-2de5-49f3-bb54-b535d7c30259")
-		(property "Reference" "CN2"
-			(at 116.586 16.51 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "B2B-XH-A_LF_SN"
-			(at 116.586 18.796 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "JLCImport:B2B-XH-A_LF_SN"
-			(at 120.65 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-XH-A-LF-SN_C158012.pdf"
-			(at 120.65 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "-25℃~+85℃ 1 1x2P 2 2.5mm 250V 2P 3A 5.75mm 7.4mm 7mm Brass K Pin PA66 Through Hole Tin UL94V-0 White XH 插件,P=2.5mm Wire To Board Connector ROHS"
-			(at 120.65 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C158012"
-			(at 120.65 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "JST"
-			(at 120.65 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "B2B-XH-A(LF)(SN)"
-			(at 120.65 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ac21ec7f-2f54-462f-b624-6f632a88f4ae")
-		)
-		(pin "2"
-			(uuid "9d81b7fe-8437-43f8-9e32-db91b6928fcb")
-		)
-		(instances
-			(project ""
-				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
-					(reference "CN2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VBUS")
 		(at 60.96 99.06 0)
 		(unit 1)
@@ -11139,102 +11680,6 @@
 		)
 	)
 	(symbol
-		(lib_id "JLCImport:B2B-XH-A_LF_SN")
-		(at 92.71 26.67 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0e5acff4-a80a-4f3d-be7d-a33ad9ba0b5b")
-		(property "Reference" "CN1"
-			(at 89.154 16.764 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "B2B-XH-A_LF_SN"
-			(at 89.154 18.796 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "JLCImport:B2B-XH-A_LF_SN"
-			(at 92.71 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-XH-A-LF-SN_C158012.pdf"
-			(at 92.71 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "-25℃~+85℃ 1 1x2P 2 2.5mm 250V 2P 3A 5.75mm 7.4mm 7mm Brass K Pin PA66 Through Hole Tin UL94V-0 White XH 插件,P=2.5mm Wire To Board Connector ROHS"
-			(at 92.71 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C158012"
-			(at 92.71 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "JST"
-			(at 92.71 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "B2B-XH-A(LF)(SN)"
-			(at 92.71 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "eeb947c4-4d38-4d3d-b529-357a871c0f56")
-		)
-		(pin "1"
-			(uuid "6c9b415f-10f7-4f85-8ed4-2c311677a1cc")
-		)
-		(instances
-			(project ""
-				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
-					(reference "CN1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_JLCPCB-Capacitors:0805,4.7uF")
 		(at 231.14 87.63 90)
 		(unit 1)
@@ -11492,6 +11937,70 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 62.23 99.06 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1c7643eb-2ace-449d-8348-7fef3c2d2d31")
+		(property "Reference" "TP4"
+			(at 68.326 100.838 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS Testpoint"
+			(at 73.66 99.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 62.23 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 62.23 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 62.23 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c9fe30da-7903-413b-bd83-498bec7650ef")
+		)
+		(instances
+			(project "eink-pcb"
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_JLCPCB-Capacitors:0603,1uF")
 		(at 222.25 77.47 90)
 		(unit 1)
@@ -11684,71 +12193,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VBUS")
-		(at 87.63 77.47 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "28be32cc-3d0e-48b9-8d3f-29de5a83c06a")
-		(property "Reference" "#PWR026"
-			(at 87.63 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 87.63 73.914 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 87.63 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "71ef7f13-6730-40a1-b59f-92584df2ee17")
-		)
-		(instances
-			(project "eink-pcb"
-				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "JLCImport:MBR0530")
 		(at 184.15 38.1 180)
 		(unit 1)
@@ -11837,6 +12281,100 @@
 			(project ""
 				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "JLCImport:B2B-PH-K-S_LF_SN")
+		(at 121.92 26.67 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2c9d10a4-43eb-4857-9d2d-10d66b4bd13e")
+		(property "Reference" "CN2"
+			(at 121.92 17.018 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B2B-PH-K-S_LF_SN"
+			(at 121.92 18.796 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "JLCImport:B2B-PH-K-S_LF_SN"
+			(at 121.92 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-PH-K-S-LF-SN_C131337.pdf"
+			(at 121.92 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "-25℃~+85℃ 1 100V 1x2P 2 2A 2P 2mm 4.5mm 5.9mm 6mm Brass K Pin PA66 PH Through Hole Tin UL94V-0 White 插件,P=2mm Wire To Board Connector ROHS"
+			(at 121.92 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C131337"
+			(at 121.92 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 121.92 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "B2B-PH-K-S(LF)(SN)"
+			(at 121.92 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9b2a1e99-8e7c-44fc-9ef8-6a694a12f060")
+		)
+		(pin "1"
+			(uuid "1d615e91-76cf-4d1f-95ab-e3638f3d9b03")
+		)
+		(instances
+			(project "eink-pcb"
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "CN2")
 					(unit 1)
 				)
 			)
@@ -13506,6 +14044,165 @@
 		)
 	)
 	(symbol
+		(lib_id "JLCImport:B2B-PH-K-S_LF_SN")
+		(at 33.02 163.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3d7a1a5d-5779-464a-bb0c-d3e5adb4d9f5")
+		(property "Reference" "CN3"
+			(at 33.02 173.482 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B2B-PH-K-S_LF_SN"
+			(at 33.02 171.704 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "JLCImport:B2B-PH-K-S_LF_SN"
+			(at 33.02 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-PH-K-S-LF-SN_C131337.pdf"
+			(at 33.02 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "-25℃~+85℃ 1 100V 1x2P 2 2A 2P 2mm 4.5mm 5.9mm 6mm Brass K Pin PA66 PH Through Hole Tin UL94V-0 White 插件,P=2mm Wire To Board Connector ROHS"
+			(at 33.02 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C131337"
+			(at 33.02 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 33.02 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "B2B-PH-K-S(LF)(SN)"
+			(at 33.02 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cad4ba56-ed13-4159-9050-10de3071cfe3")
+		)
+		(pin "1"
+			(uuid "6683ba54-035d-46ce-98a2-8f7acbfc377a")
+		)
+		(instances
+			(project ""
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "CN3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 24.13 26.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "424bfd55-470f-42e0-8a45-31640f2e3c99")
+		(property "Reference" "#PWR030"
+			(at 24.13 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VIN"
+			(at 24.13 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 24.13 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6629ad1b-0129-4c2c-aa39-299b3f5fbf47")
+		)
+		(instances
+			(project "eink-pcb"
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 193.04 38.1 0)
 		(unit 1)
@@ -13565,6 +14262,210 @@
 			(project ""
 				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Diodes:Schottky,SS34")
+		(at 20.32 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4445d95d-a70d-4124-ba26-0dde401316bc")
+		(property "Reference" "D4"
+			(at 17.018 26.162 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SS34"
+			(at 16.764 27.432 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:D_SMA"
+			(at 18.542 29.21 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407101107_MDD-Microdiode-Semiconductor-SS34_C8678.pdf"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "40V Independent Type 3A 550mV@3A SMA(DO-214AC) Schottky Diodes ROHS"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C8678"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock" "1971586"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price" "0.030USD"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Process" "SMT"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Minimum Qty" "5"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Attrition Qty" "8"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Diodes,Schottky Barrier Diodes (SBD)"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "MDD（Microdiode Electronics）"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" "SS34"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rectified Current" "3A"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Forward Voltage (Vf@If)" "550mV@3A"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Reverse Voltage (Vr)" "40V"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Diode Configuration" "Independent Type"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Reverse Leakage Current (Ir)" "500uA@40V"
+			(at 20.32 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9fbd2a39-ad1c-477f-931c-c1c19b42f0b3")
+		)
+		(pin "2"
+			(uuid "b3797a2f-d3d6-41c8-bcc6-3029dd512b3d")
+		)
+		(instances
+			(project ""
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -13851,6 +14752,71 @@
 			(project ""
 				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 87.63 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4765acc8-ad3b-44dd-8df6-3e865d5fc7c2")
+		(property "Reference" "#PWR033"
+			(at 87.63 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 87.122 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 87.63 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "83633a84-5009-4bb8-970f-de18c9610a56")
+		)
+		(instances
+			(project "eink-pcb"
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -14642,6 +15608,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 16.51 34.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4e08eeb7-bbc9-4660-a705-7aa0f3606c68")
+		(property "Reference" "#PWR026"
+			(at 16.51 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 16.002 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 16.51 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 16.51 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 16.51 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "15e1ddb0-3664-4f7d-8cd7-66d05acdf919")
+		)
+		(instances
+			(project ""
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_JLCPCB-Capacitors:0402,100nF")
 		(at 68.58 38.1 0)
 		(unit 1)
@@ -15090,6 +16121,73 @@
 			(project "eink-pcb"
 				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 73.66 33.02 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "52e47c54-4c37-4cce-9c98-255fc9c8890a")
+		(property "Reference" "TP1"
+			(at 78.74 31.7499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3v3 Testpoint"
+			(at 78.74 34.2899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 73.66 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 73.66 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 73.66 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "99a45efd-893a-4206-8385-e1a1371ef4e6")
+		)
+		(instances
+			(project ""
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -15572,6 +16670,70 @@
 			(project ""
 				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
 					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 30.48 157.48 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "629fbd09-5de6-4465-afc6-4c8cc646e884")
+		(property "Reference" "TP3"
+			(at 26.924 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VIN Testpoint"
+			(at 24.384 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 30.48 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 30.48 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 30.48 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f14ec4e6-87a8-45fe-8ce7-37217fc7c885")
+		)
+		(instances
+			(project "eink-pcb"
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -16350,7 +17512,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 93.98 33.02 0)
+		(at 96.52 33.02 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16359,7 +17521,7 @@
 		(fields_autoplaced yes)
 		(uuid "6f91cf56-01f9-4842-bd14-1ead8716f24e")
 		(property "Reference" "#PWR021"
-			(at 93.98 39.37 0)
+			(at 96.52 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16368,7 +17530,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 93.98 38.1 0)
+			(at 96.52 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16376,7 +17538,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 33.02 0)
+			(at 96.52 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16385,7 +17547,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 33.02 0)
+			(at 96.52 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16394,7 +17556,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 93.98 33.02 0)
+			(at 96.52 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17514,7 +18676,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 20.32 31.75 0)
+		(at 20.32 26.67 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17522,7 +18684,7 @@
 		(dnp no)
 		(uuid "82f2369d-2f95-41ff-befd-cb2685a76ed5")
 		(property "Reference" "#PWR012"
-			(at 20.32 35.56 0)
+			(at 20.32 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17531,7 +18693,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 20.32 28.194 0)
+			(at 19.05 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17539,7 +18701,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 20.32 31.75 0)
+			(at 20.32 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17548,7 +18710,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 20.32 31.75 0)
+			(at 20.32 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17557,7 +18719,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 20.32 31.75 0)
+			(at 20.32 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17739,7 +18901,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 121.92 33.02 0)
+		(at 119.38 33.02 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17748,7 +18910,7 @@
 		(fields_autoplaced yes)
 		(uuid "90cc0f5c-8e35-4a0b-9d18-e6cdee202e6d")
 		(property "Reference" "#PWR022"
-			(at 121.92 39.37 0)
+			(at 119.38 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17757,7 +18919,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 121.92 38.1 0)
+			(at 119.38 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17765,7 +18927,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 33.02 0)
+			(at 119.38 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17774,7 +18936,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 33.02 0)
+			(at 119.38 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17783,7 +18945,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 121.92 33.02 0)
+			(at 119.38 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17864,6 +19026,70 @@
 			(project ""
 				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 20.32 39.37 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9e24b291-b3da-4c38-b163-53e3c255104f")
+		(property "Reference" "TP2"
+			(at 17.526 42.926 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V Testpoint"
+			(at 19.05 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 15.24 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 15.24 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 20.32 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2f14bad6-f337-4f80-b349-7c276369b040")
+		)
+		(instances
+			(project "eink-pcb"
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -18091,6 +19317,100 @@
 		)
 	)
 	(symbol
+		(lib_id "JLCImport:B2B-PH-K-S_LF_SN")
+		(at 99.06 26.67 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a2a91466-a625-4a3f-b253-59d4771333e3")
+		(property "Reference" "CN1"
+			(at 99.06 17.018 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B2B-PH-K-S_LF_SN"
+			(at 99.06 18.796 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "JLCImport:B2B-PH-K-S_LF_SN"
+			(at 99.06 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-PH-K-S-LF-SN_C131337.pdf"
+			(at 99.06 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "-25℃~+85℃ 1 100V 1x2P 2 2A 2P 2mm 4.5mm 5.9mm 6mm Brass K Pin PA66 PH Through Hole Tin UL94V-0 White 插件,P=2mm Wire To Board Connector ROHS"
+			(at 99.06 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C131337"
+			(at 99.06 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 99.06 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "B2B-PH-K-S(LF)(SN)"
+			(at 99.06 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cd945cef-d726-4b7c-a5d4-e639f737e169")
+		)
+		(pin "1"
+			(uuid "e035d09e-7833-48e8-b0ff-5413b832cb99")
+		)
+		(instances
+			(project "eink-pcb"
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "CN1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "JLCImport:FC-2012HRK-620D")
 		(at 87.63 82.55 90)
 		(unit 1)
@@ -18109,7 +19429,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "RED LED"
+		(property "Value" "VBUS LED"
 			(at 91.44 85.0899 90)
 			(effects
 				(font
@@ -18206,7 +19526,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "BLUE LED"
+		(property "Value" "ESP LED"
 			(at 130.81 85.0899 90)
 			(effects
 				(font
@@ -18471,6 +19791,72 @@
 			(project ""
 				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 40.64 162.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae1e1671-8fdd-4308-bcb1-0283b554f0bf")
+		(property "Reference" "#PWR032"
+			(at 40.64 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 40.64 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 40.64 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "72b2d74b-019e-499a-aaed-56c2b5562671")
+		)
+		(instances
+			(project "eink-pcb"
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -18758,6 +20144,70 @@
 			(project ""
 				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 49.53 142.24 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bd19ace6-85dd-4e15-bd3d-9ea1c8073baf")
+		(property "Reference" "TP5"
+			(at 46.736 145.796 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND Testpoint"
+			(at 48.26 148.336 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 44.45 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 44.45 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 49.53 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a87fa9a1-6d01-4099-8505-368d4892588d")
+		)
+		(instances
+			(project "eink-pcb"
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -19396,6 +20846,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 30.48 156.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ceb51720-d2ba-4391-aa86-8d6d86b5d6ed")
+		(property "Reference" "#PWR031"
+			(at 30.48 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VIN"
+			(at 30.48 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 30.48 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9e537b99-223a-4579-985d-696b9cb88df5")
+		)
+		(instances
+			(project "eink-pcb"
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_JLCPCB-Capacitors:0603,1uF")
 		(at 222.25 92.71 90)
 		(unit 1)
@@ -19878,6 +21393,210 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_JLCPCB-Diodes:Schottky,SS34")
+		(at 24.13 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d79b3686-da2c-46df-b3f4-938d7818c6ec")
+		(property "Reference" "D5"
+			(at 24.638 25.654 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SS34"
+			(at 24.892 27.178 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:D_SMA"
+			(at 22.352 29.21 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407101107_MDD-Microdiode-Semiconductor-SS34_C8678.pdf"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "40V Independent Type 3A 550mV@3A SMA(DO-214AC) Schottky Diodes ROHS"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C8678"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock" "1971586"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price" "0.030USD"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Process" "SMT"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Minimum Qty" "5"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Attrition Qty" "8"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Diodes,Schottky Barrier Diodes (SBD)"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "MDD（Microdiode Electronics）"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" "SS34"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rectified Current" "3A"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Forward Voltage (Vf@If)" "550mV@3A"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Reverse Voltage (Vr)" "40V"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Diode Configuration" "Independent Type"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Reverse Leakage Current (Ir)" "500uA@40V"
+			(at 24.13 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5d22a076-f2d9-4765-aa69-7eaec73bdc2e")
+		)
+		(pin "2"
+			(uuid "02c4cccd-6db4-4ddf-9030-3128db11affb")
+		)
+		(instances
+			(project "eink-pcb"
+				(path "/99916884-20cb-43a4-b331-2f57c874a6c2"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "JLCImport:SI1308EDL_C7603347")
 		(at 170.18 62.23 0)
 		(unit 1)
@@ -20230,7 +21949,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e6a10d73-818e-4766-9b03-e8bd43a8ed5b")
 		(property "Reference" "LED2"
 			(at 111.76 82.5499 90)
@@ -20241,8 +21959,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "GREEN LED"
-			(at 111.76 85.0899 90)
+		(property "Value" "3V3 LED"
+			(at 112.014 84.836 90)
 			(effects
 				(font
 					(size 1.27 1.27)
