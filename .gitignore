@@ -16,3 +16,6 @@ production/backups/
 
 # Local cleanup staging
 _to_delete/
+
+# Datasheet PDFs stay local; datasheets/README.md links to each one online
+datasheets/*.pdf
